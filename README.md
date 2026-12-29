@@ -137,13 +137,12 @@ const dhruvPawar = {
 ## GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=real-dhruv&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=A78BFA&text_color=E5E7EB&ring_color=8B5CF6&border_radius=12&count_private=true&include_all_commits=true" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=real-dhruv&theme=radical&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakNum=E5E7EB&sideNums=E5E7EB&currStreakLabel=8B5CF6&sideLabels=8B5CF6&dates=6B7280&border_radius=12" />
+  <img src="https://streak-stats.demolab.com?user=real-dhruv&theme=radical&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakNum=E5E7EB&sideNums=E5E7EB&currStreakLabel=8B5CF6&sideLabels=8B5CF6&dates=6B7280&border_radius=12" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=real-dhruv&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=E5E7EB&border_radius=12&langs_count=8&hide=html,css" />
-  <img width="49%" src="https://github-profile-trophy.vercel.app/?username=real-dhruv&theme=radical&no-frame=true&no-bg=true&margin-w=4&margin-h=4&column=4&rank=SECRET,SSS,SS,S,AAA,AA,A" />
+  <img src="https://img.shields.io/badge/NPTEL_Big_Data-Elite_%2B_Gold,_top_5%25-8B5CF6?style=flat-square" height="24" alt="NPTEL Big Data Computing: Elite + Gold, top 5%" />
+  <img src="https://img.shields.io/badge/MaTPO_Aptitude_Idol_2025-finalist,_top_0.14%25-8B5CF6?style=flat-square" height="24" alt="MaTPO Aptitude Idol 2025: finalist, top 0.14%" />
 </p>
 
 <p align="center">
@@ -154,20 +153,14 @@ const dhruvPawar = {
 
 ## Featured Projects
 
-<p align="center">
-  <a href="https://github.com/real-dhruv/-Advanced-AI-Reasoning-System-Pro">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=real-dhruv&repo=-Advanced-AI-Reasoning-System-Pro&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=A78BFA&text_color=E5E7EB&border_radius=12" />
-  </a>
-  <a href="https://github.com/real-dhruv/Multi_Agent-Debate">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=real-dhruv&repo=Multi_Agent-Debate&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=A78BFA&text_color=E5E7EB&border_radius=12" />
-  </a>
-  <a href="https://github.com/real-dhruv/Neural-Data-Anlayst">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=real-dhruv&repo=Neural-Data-Anlayst&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=A78BFA&text_color=E5E7EB&border_radius=12" />
-  </a>
-  <a href="https://github.com/real-dhruv/crew-ai-agent">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=real-dhruv&repo=crew-ai-agent&theme=radical&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=A78BFA&text_color=E5E7EB&border_radius=12" />
-  </a>
-</p>
+| Project | |
+|---|---|
+| **[Cipher](https://github.com/real-dhruv/cipher)**<br/>AI spreadsheet analysis without sending the data | <a href="https://real-dhruv.github.io/cipher/"><img src="https://img.shields.io/badge/demo-live-A78BFA?style=flat-square" alt="Live demo" /></a> <a href="https://dhruvpawar.dev/cipher/"><img src="https://img.shields.io/badge/case_study-read-8B5CF6?style=flat-square" alt="Case study" /></a> <a href="https://github.com/real-dhruv/cipher/actions/workflows/test.yml"><img src="https://img.shields.io/github/actions/workflow/status/real-dhruv/cipher/test.yml?style=flat-square&label=tests" alt="Test status" /></a> <a href="https://github.com/real-dhruv/cipher/blob/master/eval/results/SUMMARY.md"><img src="https://img.shields.io/badge/evals-50%2F51_correct-8B5CF6?style=flat-square" alt="Evals: 50/51 correct with Claude" /></a> <img src="https://img.shields.io/github/license/real-dhruv/cipher?style=flat-square&color=8B5CF6" alt="License" /> |
+| **[Parakh](https://github.com/real-dhruv/parakh)**<br/>A second opinion on jewellery estimates | <a href="https://parakh-tan.vercel.app"><img src="https://img.shields.io/badge/demo-live-A78BFA?style=flat-square" alt="Live demo" /></a> <img src="https://img.shields.io/github/languages/top/real-dhruv/parakh?style=flat-square&color=8B5CF6" alt="Top language" /> |
+| **[Multi-Agent Debate](https://github.com/real-dhruv/Multi_Agent-Debate)**<br/>Agents debate, fact-check with RAG, and a judge scores the consensus | <img src="https://img.shields.io/github/languages/top/real-dhruv/Multi_Agent-Debate?style=flat-square&color=8B5CF6" alt="Top language" /> |
+| **[Advanced AI Reasoning System Pro](https://github.com/real-dhruv/-Advanced-AI-Reasoning-System-Pro)**<br/>Multi-methodology reasoning system with a Gradio interface | <img src="https://img.shields.io/github/languages/top/real-dhruv/-Advanced-AI-Reasoning-System-Pro?style=flat-square&color=8B5CF6" alt="Top language" /> |
+| **[Neural Data Analyst](https://github.com/real-dhruv/Neural-Data-Anlayst)**<br/>AI-powered business intelligence suite | <img src="https://img.shields.io/github/languages/top/real-dhruv/Neural-Data-Anlayst?style=flat-square&color=8B5CF6" alt="Top language" /> |
+| **[crew-ai-agent](https://github.com/real-dhruv/crew-ai-agent)**<br/>Research and blog-writing crew built with crewAI | <img src="https://img.shields.io/github/languages/top/real-dhruv/crew-ai-agent?style=flat-square&color=8B5CF6" alt="Top language" /> |
 
 ---
 
