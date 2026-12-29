@@ -52,7 +52,7 @@ Repos: 22 | Followers: 1 | Commits: 228
   &nbsp;
   <a href="https://github.com/real-dhruv"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="24"/></a>
   &nbsp;
-  <a href="https://dhruvlabs.dev"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=flat-square&logo=rocket&logoColor=white" height="24"/></a>
+  <a href="https://dhruvpawar.dev/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=flat-square&logo=rocket&logoColor=white" height="24"/></a>
   &nbsp;
   <img src="https://komarev.com/ghpvc/?username=real-dhruv&label=Views&color=blueviolet&style=flat-square" height="24"/>
 </p>
